@@ -1,0 +1,19 @@
+# Orchestrator configuration.
+
+# Retries for transient tool failures (exponential backoff).
+retry:
+  max_attempts: 3
+  base_delay_seconds: 0.5
+  backoff_factor: 2.0
+  max_delay_seconds: 5.0
+
+# Tools at this risk level pause the run for human approval.
+approval:
+  high_risk_tools:
+    - write_report
+    - execute_action
+
+# Mock tool behaviour.
+tools:
+  # How many times flaky_lookup fails before it succeeds.
+  flaky_failures: 2
