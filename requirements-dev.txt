@@ -4,6 +4,6 @@ pydantic==2.10.4
 pydantic-settings==2.7.1
 PyYAML==6.0.2
 httpx==0.28.1
-langgraph==0.2.60
-pytest==8.3.4
-pytest-asyncio==0.24.0
+langgraph==1.0.10
+pytest==9.0.3
+pytest-asyncio==1.2.0
